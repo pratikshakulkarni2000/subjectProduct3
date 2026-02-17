@@ -1,0 +1,12 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-md-3 my-4">
+            <app-product-form></app-product-form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4 mb-3" *ngFor="let pr of prodArr; trackBy : trackById">
+            <app-product-cards [data]="pr"></app-product-cards>
+        </div>
+    </div>
+</div>
